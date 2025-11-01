@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "294010403353",
+    "project_id": "rony-bc03a",
+    "storage_bucket": "rony-bc03a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294010403353:android:448b07dbb2d15e926f4888",
+        "android_client_info": {
+          "package_name": "com.example.untitled6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd9bwC_29t2-O-VI6z0I0U1UYEBFMmHeY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
